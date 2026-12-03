@@ -42,7 +42,7 @@ Run the tests with `python -m pytest`.
 
 ## Provenance
 
-Built in December 2026 as a small prototype in response to a job posting that asked for a tool answering "What shipped?" from a project's code, tickets and docs. It was written with AI coding assistance (Claude) and then reviewed and tested by the author.
+Built in December 2026 as a small prototype in response to a job posting that asked for a tool answering "What shipped?" from a project's code, tickets and docs. The code, tests and documentation were written by an AI coding assistant (Claude) at the repository owner's direction. The owner chose the problem and scope and ran the tool; the code was not hand-written by the owner.
 
 ## Limitations
 
